@@ -1,0 +1,3 @@
+{"id":11,"request":101,"tenant":7,"stop":true,"delivered":false,"usage":null}
+{"id":12,"request":102,"tenant":9,"stop":true,"delivered":true,"usage":{"completion_tokens":24,"prompt_tokens":1152,"total_tokens":1176,"prompt_tokens_details":{"cached_tokens":1024}}}
+{"id":13,"request":101,"tenant":7,"stop":true,"delivered":true,"usage":{"completion_tokens":48,"prompt_tokens":1408,"total_tokens":1456,"prompt_tokens_details":{"cached_tokens":1280}}}

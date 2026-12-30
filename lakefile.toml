@@ -1,0 +1,9 @@
+name = "lean-ai-metering"
+version = "0.1.0"
+defaultTargets = ["AIMetering"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "AIMetering"

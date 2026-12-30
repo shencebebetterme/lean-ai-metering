@@ -1,0 +1,72 @@
+{
+  "schema": "ai-metering-v1",
+  "provider": {
+    "input": 2000,
+    "cached": 500,
+    "output": 8000
+  },
+  "retail": {
+    "input": 3000,
+    "cached": 750,
+    "output": 12000
+  },
+  "attempts": [
+    {
+      "id": 21,
+      "request": 201,
+      "tenant": 7,
+      "stop": false,
+      "delivered": false,
+      "usage": null
+    },
+    {
+      "id": 22,
+      "request": 202,
+      "tenant": 7,
+      "stop": true,
+      "delivered": true,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 2048,
+        "total_tokens": 2064,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "statement": [
+    {
+      "attempt": 22,
+      "usage": {
+        "prompt_tokens": 2048,
+        "completion_tokens": 16,
+        "total_tokens": 2064,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "amount": 4224000
+    },
+    {
+      "attempt": 21,
+      "usage": {
+        "prompt_tokens": 1536,
+        "completion_tokens": 4,
+        "total_tokens": 1540,
+        "prompt_tokens_details": {
+          "cached_tokens": 1024
+        }
+      },
+      "amount": 1568000
+    }
+  ],
+  "ledger": [
+    {
+      "request": 202,
+      "tenant": 7,
+      "attempt": 22,
+      "amount": 6336000
+    }
+  ]
+}

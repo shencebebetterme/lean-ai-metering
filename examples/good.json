@@ -1,0 +1,105 @@
+{
+  "schema": "ai-metering-v1",
+  "provider": {
+    "input": 2000,
+    "cached": 500,
+    "output": 8000
+  },
+  "retail": {
+    "input": 3000,
+    "cached": 750,
+    "output": 12000
+  },
+  "attempts": [
+    {
+      "id": 11,
+      "request": 101,
+      "tenant": 7,
+      "stop": true,
+      "delivered": false,
+      "usage": null
+    },
+    {
+      "id": 12,
+      "request": 102,
+      "tenant": 9,
+      "stop": true,
+      "delivered": true,
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 1152,
+        "total_tokens": 1176,
+        "prompt_tokens_details": {
+          "cached_tokens": 1024
+        }
+      }
+    },
+    {
+      "id": 13,
+      "request": 101,
+      "tenant": 7,
+      "stop": true,
+      "delivered": true,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 1408,
+        "total_tokens": 1456,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        }
+      }
+    }
+  ],
+  "statement": [
+    {
+      "attempt": 13,
+      "usage": {
+        "prompt_tokens": 1408,
+        "completion_tokens": 48,
+        "total_tokens": 1456,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        }
+      },
+      "amount": 1280000
+    },
+    {
+      "attempt": 12,
+      "usage": {
+        "prompt_tokens": 1152,
+        "completion_tokens": 24,
+        "total_tokens": 1176,
+        "prompt_tokens_details": {
+          "cached_tokens": 1024
+        }
+      },
+      "amount": 960000
+    },
+    {
+      "attempt": 11,
+      "usage": {
+        "prompt_tokens": 1408,
+        "completion_tokens": 48,
+        "total_tokens": 1456,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "amount": 3200000
+    }
+  ],
+  "ledger": [
+    {
+      "request": 101,
+      "tenant": 7,
+      "attempt": 13,
+      "amount": 1920000
+    },
+    {
+      "request": 102,
+      "tenant": 9,
+      "attempt": 12,
+      "amount": 1440000
+    }
+  ]
+}

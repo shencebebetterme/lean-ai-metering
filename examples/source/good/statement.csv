@@ -1,0 +1,4 @@
+attempt,prompt_tokens,cached_tokens,completion_tokens,total_tokens,amount
+13,1408,1280,48,1456,1280000
+12,1152,1024,24,1176,960000
+11,1408,0,48,1456,3200000

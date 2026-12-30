@@ -1,0 +1,52 @@
+{
+  "schema": "ai-metering-v1",
+  "provider": {
+    "input": 2000,
+    "cached": 500,
+    "output": 8000
+  },
+  "retail": {
+    "input": 3000,
+    "cached": 750,
+    "output": 12000
+  },
+  "attempts": [
+    {
+      "id": 1,
+      "request": 100,
+      "tenant": 7,
+      "stop": true,
+      "delivered": true,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 256,
+        "total_tokens": 272,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "statement": [
+    {
+      "attempt": 1,
+      "usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 16,
+        "total_tokens": 272,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "amount": 640000
+    }
+  ],
+  "ledger": [
+    {
+      "request": 100,
+      "tenant": 7,
+      "attempt": 1,
+      "amount": 960000
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "provider": {
+    "input": 2000,
+    "cached": 500,
+    "output": 8000
+  },
+  "retail": {
+    "input": 3000,
+    "cached": 750,
+    "output": 12000
+  }
+}
